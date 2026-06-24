@@ -1,0 +1,350 @@
+.container {
+  max-width: 1100px;
+  margin: 100px auto 0 auto;
+  padding: 25px 20px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+main {
+  margin-left: 350px; 
+  margin-right: 350px;
+}
+
+/* ---------- фильтры на главной странице ---------- */
+
+.filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #444;
+  background-color: #1f1f2e;
+  color: #fff;
+  font-size: 14px;
+  margin: 2px;
+}
+
+.checkout-btn {
+  margin-top: auto;
+  background-color: #df0909;
+  color: #1f1f2e;
+  border: none;
+  padding: 8px 0;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.genre-select {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #444;
+  background-color: #1f1f2e;
+  color: #fff;
+  font-size: 14px;
+}
+
+/* ---------- сетка с карточками фильмов ---------- */
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #df0909;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.back-btn:hover {
+  color: #a40101;
+  transition: 0.3s;
+}
+
+.movie-page-content {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.movie-page-poster {
+  width: 280px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.movie-page-info {
+  flex: 1;
+  min-width: 250px;
+}
+
+.favorite-btn-inline {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+.movie-description {
+  line-height: 1.6;
+  color: #ccc;
+  margin: 15px 0;
+}
+
+.sessions-list {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.session-btn {
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: 1px solid #df0909;
+  background: none;
+  color: #df0909;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.session-btn:hover {
+  background-color: #c40808;
+  color: #1f1f2e;
+  transition: 0.3s;
+}
+
+.session-btn:active {
+  background-color: #820606;
+  border-color: #820606;
+  transition: 0.3s;
+}
+
+/* ---------- страница выбора мест ---------- */
+
+.booking-content {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.seats-area {
+  flex: 2;
+  min-width: 300px;
+  background-color: #1f1f2e;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+.screen {
+  text-align: center;
+  background-color: #444;
+  color: #aaa;
+  padding: 8px;
+  border-radius: 50% / 100%;
+  margin-bottom: 30px;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.row-number {
+  width: 18px;
+  color: #777;
+  font-size: 12px;
+  text-align: right;
+}
+
+.seat {
+  width: 28px;
+  height: 28px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.seat-free {
+  background-color: #3a3a4d;
+  color: #ccc;
+}
+
+.seat-free:hover {
+  background-color: #50506a;
+}
+
+.seat-selected {
+  background-color: #df0909;
+  color: #fff;
+}
+
+.seat-taken {
+  background-color: rgb(51, 51, 51);
+  color: #fff;
+  cursor: not-allowed;
+}
+
+.seat-legend {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 25px;
+  font-size: 13px;
+  color: #aaa;
+  flex-wrap: wrap;
+}
+
+.seat-legend div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend-box {
+  cursor: default;
+  width: 16px;
+  height: 16px;
+}
+
+/* ---------- блок заказа справа ---------- */
+
+.order-summary {
+  flex: 1;
+  min-width: 250px;
+  background-color: #1f1f2e;
+  padding: 20px;
+  border-radius: 8px;
+  height: fit-content;
+}
+
+.order-summary ul {
+  padding-left: 18px;
+  margin: 8px 0;
+}
+
+.no-seats-text {
+  color: #777;
+  font-size: 14px;
+}
+
+.checkout-btn,
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #df0909;
+  color: #1f1f2e;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.checkout-btn:disabled {
+  background-color: #555;
+  color: #999;
+  cursor: not-allowed;
+}
+
+.checkout-btn:not(:disabled):hover,
+.submit-btn:hover {
+  background-color: #df0909;
+}
+
+/* ---------- страница оформления заказа ---------- */
+
+.checkout-form {
+  max-width: 420px;
+  margin-top: 20px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #444;
+  background-color: #1f1f2e;
+  color: #fff;
+  font-size: 14px;
+}
+
+.form-error {
+  color: #ff6b6b;
+  font-size: 13px;
+  margin: 5px 0 0 0;
+}
+
+.success-message {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.success-message h1 {
+  color: #2ecc71;
+}
+
+.success-message button {
+  margin: 10px;
+  padding: 10px 20px;
+  background-color: #df0909;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* ---------- страница "мои билеты" ---------- */
+
+.booking-item {
+  background-color: #1f1f2e;
+  padding: 18px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.booking-item h3 {
+  margin-top: 0;
+}
+
+.booking-date {
+  color: #777;
+  font-size: 12px;
+}
